@@ -63,6 +63,6 @@ for page in range(1, 101):
             "job_title": item.get("job_title"),
             "diagnosis_notes": item.get("diagnosis_notes")
         })
-    time.sleep(1)  # Respect API rate limits
+    time.sleep(1) 
 save_to_database(records)
 ```
